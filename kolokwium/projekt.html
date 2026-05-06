@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz i Podgląd</title>
+
+    <link rel="stylesheet" href="projekt.css">
+</head>
+<body>
+    <ul>
+        <h3>Lista zadań</h3>
+        <a href="https://github.com/Artem0707Dec/Projekt">Link do Repozytorium</a>
+        <div class="input-group">
+            <label for="linia1">Opis zadania:</label>
+            <input type="text" id="linia1">
+        </div>
+        <div class="input-group">
+            <label for="linia2">Data
+            <input type="date" id="linia2" ></label>
+        </div>
+        <button onclick="zapiszDane()">Zapisz</button>
+    </ul>
+
+    <!-- PRAWY BLOK: POKAZ -->
+    <div class="preview-panel">
+        <div id="wynikLinia1" class="preview-line"></div>
+        <div id="wynikLinia2" class="preview-line"></div>
+    </div>
+
+    <script>
+        function zapiszDane() {
+            // Pobranie wartości z inputów
+            const tekst1 = document.getElementById('linia1').value;
+            const tekst2 = document.getElementById('linia2').value;
+
+            // Przypisanie wartości do kontenerów po prawej stronie
+            document.getElementById('wynikLinia1').innerText = "Zadanie: "+  tekst1;
+            document.getElementById('wynikLinia2').innerText = "Data: " + tekst2;
+        }
+    </script>
+
+</body>
+</html>
